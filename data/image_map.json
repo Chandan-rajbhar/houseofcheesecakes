@@ -1,0 +1,1379 @@
+{
+  "totalImages": 124,
+  "downloadedCount": 124,
+  "failures": [],
+  "images": [
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/yhoc_logo_full.png",
+      "filename": "yhoc_logo_full.png",
+      "localPath": "assets/images/yhoc_logo_full.png",
+      "webPath": "/assets/images/yhoc_logo_full.png",
+      "usedBy": [
+        "header:logo"
+      ],
+      "bytes": 94565,
+      "contentType": "image/png"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/Caramel_Drizzle_Cheesecake_wide.jpg",
+      "filename": "Caramel_Drizzle_Cheesecake_wide.jpg",
+      "localPath": "assets/images/Caramel_Drizzle_Cheesecake_wide.jpg",
+      "webPath": "/assets/images/Caramel_Drizzle_Cheesecake_wide.jpg",
+      "usedBy": [
+        "home:hero"
+      ],
+      "bytes": 162616,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/Reese_s_Chunk_Cheesecake_hero.jpg",
+      "filename": "Reese_s_Chunk_Cheesecake_hero.jpg",
+      "localPath": "assets/images/Reese_s_Chunk_Cheesecake_hero.jpg",
+      "webPath": "/assets/images/Reese_s_Chunk_Cheesecake_hero.jpg",
+      "usedBy": [
+        "home:category_tile:Specialty Cakes"
+      ],
+      "bytes": 297101,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/Peach_Cheesecake_home2.jpg",
+      "filename": "Peach_Cheesecake_home2.jpg",
+      "localPath": "assets/images/Peach_Cheesecake_home2.jpg",
+      "webPath": "/assets/images/Peach_Cheesecake_home2.jpg",
+      "usedBy": [
+        "home:category_tile:Cheesecakes"
+      ],
+      "bytes": 144674,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/Miniature_Chocolate_Drizzle_Cheesecakes_home.jpg",
+      "filename": "Miniature_Chocolate_Drizzle_Cheesecakes_home.jpg",
+      "localPath": "assets/images/Miniature_Chocolate_Drizzle_Cheesecakes_home.jpg",
+      "webPath": "/assets/images/Miniature_Chocolate_Drizzle_Cheesecakes_home.jpg",
+      "usedBy": [
+        "home:category_tile:Cupcakes"
+      ],
+      "bytes": 239248,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/Banana_Pudding_Cheesecake-_Personal_Size.png",
+      "filename": "Banana_Pudding_Cheesecake-_Personal_Size.png",
+      "localPath": "assets/images/Banana_Pudding_Cheesecake-_Personal_Size.png",
+      "webPath": "/assets/images/Banana_Pudding_Cheesecake-_Personal_Size.png",
+      "usedBy": [
+        "home:customer_favorites:banana-pudding-cheesecake",
+        "home:customer_favorites_hover:banana-pudding-cheesecake"
+      ],
+      "bytes": 189594,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/PERSONAL_StrawberryShortcakeCheesecake.jpg",
+      "filename": "PERSONAL_StrawberryShortcakeCheesecake.jpg",
+      "localPath": "assets/images/PERSONAL_StrawberryShortcakeCheesecake.jpg",
+      "webPath": "/assets/images/PERSONAL_StrawberryShortcakeCheesecake.jpg",
+      "usedBy": [
+        "home:customer_favorites:strawberry-shortcake-cheesecake",
+        "home:customer_favorites_hover:strawberry-shortcake-cheesecake"
+      ],
+      "bytes": 1276498,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/20250227_153844.heic",
+      "filename": "20250227_153844.heic",
+      "localPath": "assets/images/20250227_153844.heic",
+      "webPath": "/assets/images/20250227_153844.heic",
+      "usedBy": [
+        "home:customer_favorites:reeses-chunk-cheesecake",
+        "home:customer_favorites_hover:reeses-chunk-cheesecake"
+      ],
+      "bytes": 841373,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/20250227_104845.heic",
+      "filename": "20250227_104845.heic",
+      "localPath": "assets/images/20250227_104845.heic",
+      "webPath": "/assets/images/20250227_104845.heic",
+      "usedBy": [
+        "home:customer_favorites:original-cheesecake",
+        "home:customer_favorites_hover:original-cheesecake"
+      ],
+      "bytes": 570880,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/preview_images/9163e29257054f81b643faac0c54e527.thumbnail.0000000000.jpg",
+      "filename": "9163e29257054f81b643faac0c54e527.thumbnail.0000000000.jpg",
+      "localPath": "assets/images/9163e29257054f81b643faac0c54e527.thumbnail.0000000000.jpg",
+      "webPath": "/assets/images/9163e29257054f81b643faac0c54e527.thumbnail.0000000000.jpg",
+      "usedBy": [
+        "home:video_poster"
+      ],
+      "bytes": 57469,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/Screenshot_2025-02-05_at_9.56.29_AM.png",
+      "filename": "Screenshot_2025-02-05_at_9.56.29_AM.png",
+      "localPath": "assets/images/Screenshot_2025-02-05_at_9.56.29_AM.png",
+      "webPath": "/assets/images/Screenshot_2025-02-05_at_9.56.29_AM.png",
+      "usedBy": [
+        "home:in_the_news:Kelly Drives: Working Out, Christmas Tree Shopping, Tons of Cheesecakes, Christmas in Cape May, and Lebanese Food Fox 29’s Kelly Drives | December 4, 2024",
+        "blog_article:kelly-drives-working-out-christmas-tree-shopping-tons-of-cheesecakes-christmas-in-cape-may-and-lebanese-food-fox-29-s-kelly-drives-december-4-2024"
+      ],
+      "bytes": 239139,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/yhanne_4ffda4dd-c25a-4dc4-b0bc-87957b469f6c.webp",
+      "filename": "yhanne_4ffda4dd-c25a-4dc4-b0bc-87957b469f6c.webp",
+      "localPath": "assets/images/yhanne_4ffda4dd-c25a-4dc4-b0bc-87957b469f6c.webp",
+      "webPath": "/assets/images/yhanne_4ffda4dd-c25a-4dc4-b0bc-87957b469f6c.webp",
+      "usedBy": [
+        "home:in_the_news:PHL17 Weekend Philler: Yhanne’s House of Cheesecakes on Weekend Philler | September 30, 2024",
+        "blog_article:phl17-weekend-philler-yhanne-s-house-of-cheesecakes-on-weekend-philler-september-30-2024"
+      ],
+      "bytes": 280666,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/cheesecake-cupcakes_f844350e-2465-4959-915d-5ccbffa0a3b2.jpg",
+      "filename": "cheesecake-cupcakes_f844350e-2465-4959-915d-5ccbffa0a3b2.jpg",
+      "localPath": "assets/images/cheesecake-cupcakes_f844350e-2465-4959-915d-5ccbffa0a3b2.jpg",
+      "webPath": "/assets/images/cheesecake-cupcakes_f844350e-2465-4959-915d-5ccbffa0a3b2.jpg",
+      "usedBy": [
+        "home:in_the_news:NJ 101.5: These NJ small business bakeries are a must-visit | July 29, 2024",
+        "blog_article:nj-101-5-these-nj-small-business-bakeries-are-a-must-visit-july-29-2024"
+      ],
+      "bytes": 83203,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/7inchOriginalCheesecake_ca530b75-86a3-4759-b884-834f5a7ab069.jpg",
+      "filename": "7inchOriginalCheesecake_ca530b75-86a3-4759-b884-834f5a7ab069.jpg",
+      "localPath": "assets/images/7inchOriginalCheesecake_ca530b75-86a3-4759-b884-834f5a7ab069.jpg",
+      "webPath": "/assets/images/7inchOriginalCheesecake_ca530b75-86a3-4759-b884-834f5a7ab069.jpg",
+      "usedBy": [
+        "home:in_the_news:NJ 101.5: Where can you find the best cheesecakes in NJ | June 21, 2024",
+        "blog_article:nj-101-5-where-can-you-find-the-best-cheesecakes-in-nj-june-21-2024"
+      ],
+      "bytes": 52456,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/FR-Kenikki-Thompson-battles-768x576_08fbd9d7-1918-4d20-981e-5e65f96d81d4.jpg",
+      "filename": "FR-Kenikki-Thompson-battles-768x576_08fbd9d7-1918-4d20-981e-5e65f96d81d4.jpg",
+      "localPath": "assets/images/FR-Kenikki-Thompson-battles-768x576_08fbd9d7-1918-4d20-981e-5e65f96d81d4.jpg",
+      "webPath": "/assets/images/FR-Kenikki-Thompson-battles-768x576_08fbd9d7-1918-4d20-981e-5e65f96d81d4.jpg",
+      "usedBy": [
+        "blog_article:front-runner-new-jersey-kenikki-thompson-entertains-with-little-mermaid-rendition-at-yhanne-s-house-of-cheesecakes-june-16-2023"
+      ],
+      "bytes": 89581,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/alaska-mooses-tooth.webp",
+      "filename": "alaska-mooses-tooth.webp",
+      "localPath": "assets/images/alaska-mooses-tooth.webp",
+      "webPath": "/assets/images/alaska-mooses-tooth.webp",
+      "usedBy": [
+        "blog_article:eat-this-not-that-the-best-cheesecake-in-every-state-january-18-2022"
+      ],
+      "bytes": 62290,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/cheesecake_265907a9-e6eb-4c05-9870-2d5a86aff57e.jpg",
+      "filename": "cheesecake_265907a9-e6eb-4c05-9870-2d5a86aff57e.jpg",
+      "localPath": "assets/images/cheesecake_265907a9-e6eb-4c05-9870-2d5a86aff57e.jpg",
+      "webPath": "/assets/images/cheesecake_265907a9-e6eb-4c05-9870-2d5a86aff57e.jpg",
+      "usedBy": [
+        "blog_article:nj-com-nj-s-best-cheesecake-comes-from-this-south-jersey-shop-national-site-says-september-29-2021"
+      ],
+      "bytes": 107577,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/Screenshot_2025-02-05_at_11.09.29_AM.png",
+      "filename": "Screenshot_2025-02-05_at_11.09.29_AM.png",
+      "localPath": "assets/images/Screenshot_2025-02-05_at_11.09.29_AM.png",
+      "webPath": "/assets/images/Screenshot_2025-02-05_at_11.09.29_AM.png",
+      "usedBy": [
+        "blog_article:fox-29-s-good-day-philadelphia-our-race-realty-buying-black-yhanne-s-house-of-cheesecakes-june-23-2021"
+      ],
+      "bytes": 267973,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/Screenshot_2025-02-05_at_11.03.43_AM.png",
+      "filename": "Screenshot_2025-02-05_at_11.03.43_AM.png",
+      "localPath": "assets/images/Screenshot_2025-02-05_at_11.03.43_AM.png",
+      "webPath": "/assets/images/Screenshot_2025-02-05_at_11.03.43_AM.png",
+      "usedBy": [
+        "blog_article:6abc-there-s-love-in-every-bite-at-yhanne-s-house-of-cheesecakes-february-8-2021"
+      ],
+      "bytes": 230841,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/yhanne_61a2e18c-7177-4441-a7ea-680b15e388a1.webp",
+      "filename": "yhanne_61a2e18c-7177-4441-a7ea-680b15e388a1.webp",
+      "localPath": "assets/images/yhanne_61a2e18c-7177-4441-a7ea-680b15e388a1.webp",
+      "webPath": "/assets/images/yhanne_61a2e18c-7177-4441-a7ea-680b15e388a1.webp",
+      "usedBy": [
+        "blog_article:courier-post-online-south-jersey-business-makes-cheesecakes-from-the-heart-october-28-2020"
+      ],
+      "bytes": 74317,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/cheesecake.webp",
+      "filename": "cheesecake.webp",
+      "localPath": "assets/images/cheesecake.webp",
+      "webPath": "/assets/images/cheesecake.webp",
+      "usedBy": [
+        "blog_article:courier-post-online-yhanne-s-house-of-cheesecakes-features-more-than-50-flavors-all-baked-with-love-october-28-2020"
+      ],
+      "bytes": 53262,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/Screenshot_2025-02-05_at_10.55.29_AM.png",
+      "filename": "Screenshot_2025-02-05_at_10.55.29_AM.png",
+      "localPath": "assets/images/Screenshot_2025-02-05_at_10.55.29_AM.png",
+      "webPath": "/assets/images/Screenshot_2025-02-05_at_10.55.29_AM.png",
+      "usedBy": [
+        "blog_article:6abc-black-owned-bakery-in-clayton-nj-thriving-during-covid-19-restrictions-september-20-2020"
+      ],
+      "bytes": 153725,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/fr-yhanne-tiffany-at-table-scaled.jpg",
+      "filename": "fr-yhanne-tiffany-at-table-scaled.jpg",
+      "localPath": "assets/images/fr-yhanne-tiffany-at-table-scaled.jpg",
+      "webPath": "/assets/images/fr-yhanne-tiffany-at-table-scaled.jpg",
+      "usedBy": [
+        "blog_article:front-runner-new-jersey-yhanne-tiffany-battle-cook-up-love-with-cheesecake-business-august-22-2020"
+      ],
+      "bytes": 384191,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/yhanne.webp",
+      "filename": "yhanne.webp",
+      "localPath": "assets/images/yhanne.webp",
+      "webPath": "/assets/images/yhanne.webp",
+      "usedBy": [
+        "blog_article:phl17-weekend-philler-yhanne-s-house-of-cheesecakes-may-26-2019"
+      ],
+      "bytes": 282171,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/articles/cheesecake.jpg",
+      "filename": "cheesecake.jpg",
+      "localPath": "assets/images/cheesecake.jpg",
+      "webPath": "/assets/images/cheesecake.jpg",
+      "usedBy": [
+        "blog_article:nj-com-yhanne-s-house-of-cheesecake-is-open-in-clayton-march-19-2012"
+      ],
+      "bytes": 39475,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://www.houseofcheesecakes.net/cdn/shop/files/honey1_1.png",
+      "filename": "honey1_1.png",
+      "localPath": "assets/images/honey1_1.png",
+      "webPath": "/assets/images/honey1_1.png",
+      "usedBy": [
+        "page:our-story"
+      ],
+      "bytes": 894082,
+      "contentType": "image/png"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250305_155606.jpg",
+      "filename": "20250305_155606.jpg",
+      "localPath": "assets/images/20250305_155606.jpg",
+      "webPath": "/assets/images/20250305_155606.jpg",
+      "usedBy": [
+        "product:white-chocolate-strawberry-swirl-cheesecake:image_0"
+      ],
+      "bytes": 1006836,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/vanillabeanpersonal.jpg",
+      "filename": "vanillabeanpersonal.jpg",
+      "localPath": "assets/images/vanillabeanpersonal.jpg",
+      "webPath": "/assets/images/vanillabeanpersonal.jpg",
+      "usedBy": [
+        "product:vanilla-bean:image_0"
+      ],
+      "bytes": 1150860,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/quartersheetcheesecake.jpg",
+      "filename": "quartersheetcheesecake.jpg",
+      "localPath": "assets/images/quartersheetcheesecake.jpg",
+      "webPath": "/assets/images/quartersheetcheesecake.jpg",
+      "usedBy": [
+        "product:quarter-sheet-cheesecake:image_0"
+      ],
+      "bytes": 1453070,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/quarter_sheet_cheesecake_2.jpg",
+      "filename": "quarter_sheet_cheesecake_2.jpg",
+      "localPath": "assets/images/quarter_sheet_cheesecake_2.jpg",
+      "webPath": "/assets/images/quarter_sheet_cheesecake_2.jpg",
+      "usedBy": [
+        "product:quarter-sheet-cheesecake:image_1"
+      ],
+      "bytes": 1659912,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/strberry_shortcake_quarter_sheet.jpg",
+      "filename": "strberry_shortcake_quarter_sheet.jpg",
+      "localPath": "assets/images/strberry_shortcake_quarter_sheet.jpg",
+      "webPath": "/assets/images/strberry_shortcake_quarter_sheet.jpg",
+      "usedBy": [
+        "product:quarter-sheet-cheesecake:image_2"
+      ],
+      "bytes": 1733512,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/strberry_shortcake_quarter_sheet_2.jpg",
+      "filename": "strberry_shortcake_quarter_sheet_2.jpg",
+      "localPath": "assets/images/strberry_shortcake_quarter_sheet_2.jpg",
+      "webPath": "/assets/images/strberry_shortcake_quarter_sheet_2.jpg",
+      "usedBy": [
+        "product:quarter-sheet-cheesecake:image_3"
+      ],
+      "bytes": 2023299,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250322_120847.jpg",
+      "filename": "20250322_120847.jpg",
+      "localPath": "assets/images/20250322_120847.jpg",
+      "webPath": "/assets/images/20250322_120847.jpg",
+      "usedBy": [
+        "product:yhanne-kakes:image_0"
+      ],
+      "bytes": 1515712,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250221_102414.jpg",
+      "filename": "20250221_102414.jpg",
+      "localPath": "assets/images/20250221_102414.jpg",
+      "webPath": "/assets/images/20250221_102414.jpg",
+      "usedBy": [
+        "product:cupcakes:image_0"
+      ],
+      "bytes": 875474,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/ministrawberryshortcake_b42e0ff4-45a2-47c3-9a06-f9af9c9da5f4.jpg",
+      "filename": "ministrawberryshortcake_b42e0ff4-45a2-47c3-9a06-f9af9c9da5f4.jpg",
+      "localPath": "assets/images/ministrawberryshortcake_b42e0ff4-45a2-47c3-9a06-f9af9c9da5f4.jpg",
+      "webPath": "/assets/images/ministrawberryshortcake_b42e0ff4-45a2-47c3-9a06-f9af9c9da5f4.jpg",
+      "usedBy": [
+        "product:miniature-cheesecake-cupcakes-minis:image_0"
+      ],
+      "bytes": 1417287,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_6032.jpg",
+      "filename": "IMG_6032.jpg",
+      "localPath": "assets/images/IMG_6032.jpg",
+      "webPath": "/assets/images/IMG_6032.jpg",
+      "usedBy": [
+        "product:miniature-cheesecake-cupcakes-minis:image_1"
+      ],
+      "bytes": 1245049,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Peach_Cheesecake-Miniature_sold_by_the_dozen_ONLY.jpg",
+      "filename": "Peach_Cheesecake-Miniature_sold_by_the_dozen_ONLY.jpg",
+      "localPath": "assets/images/Peach_Cheesecake-Miniature_sold_by_the_dozen_ONLY.jpg",
+      "webPath": "/assets/images/Peach_Cheesecake-Miniature_sold_by_the_dozen_ONLY.jpg",
+      "usedBy": [
+        "product:miniature-cheesecake-cupcakes-minis:image_2"
+      ],
+      "bytes": 46772,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Miniature_Chocolate_Drizzle_Cheesecakes.jpg",
+      "filename": "Miniature_Chocolate_Drizzle_Cheesecakes.jpg",
+      "localPath": "assets/images/Miniature_Chocolate_Drizzle_Cheesecakes.jpg",
+      "webPath": "/assets/images/Miniature_Chocolate_Drizzle_Cheesecakes.jpg",
+      "usedBy": [
+        "product:miniature-cheesecake-cupcakes-minis:image_3"
+      ],
+      "bytes": 1067304,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/HeartShapedCheesecakepic.jpg",
+      "filename": "HeartShapedCheesecakepic.jpg",
+      "localPath": "assets/images/HeartShapedCheesecakepic.jpg",
+      "webPath": "/assets/images/HeartShapedCheesecakepic.jpg",
+      "usedBy": [
+        "product:heart-shaped-cheesecakes:image_0"
+      ],
+      "bytes": 305155,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/OriginalwithHouseToppingCheesecake.png",
+      "filename": "OriginalwithHouseToppingCheesecake.png",
+      "localPath": "assets/images/OriginalwithHouseToppingCheesecake.png",
+      "webPath": "/assets/images/OriginalwithHouseToppingCheesecake.png",
+      "usedBy": [
+        "product:original-w-house-topping:image_0"
+      ],
+      "bytes": 147713,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_095151.jpg",
+      "filename": "20250225_095151.jpg",
+      "localPath": "assets/images/20250225_095151.jpg",
+      "webPath": "/assets/images/20250225_095151.jpg",
+      "usedBy": [
+        "product:limoncello-cake:image_0"
+      ],
+      "bytes": 785017,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_095107.jpg",
+      "filename": "20250225_095107.jpg",
+      "localPath": "assets/images/20250225_095107.jpg",
+      "webPath": "/assets/images/20250225_095107.jpg",
+      "usedBy": [
+        "product:limoncello-cake:image_1"
+      ],
+      "bytes": 703849,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_094723.jpg",
+      "filename": "20250225_094723.jpg",
+      "localPath": "assets/images/20250225_094723.jpg",
+      "webPath": "/assets/images/20250225_094723.jpg",
+      "usedBy": [
+        "product:limoncello-cake:image_2"
+      ],
+      "bytes": 568630,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_174910.jpg",
+      "filename": "20250225_174910.jpg",
+      "localPath": "assets/images/20250225_174910.jpg",
+      "webPath": "/assets/images/20250225_174910.jpg",
+      "usedBy": [
+        "product:carrot-cake:image_0"
+      ],
+      "bytes": 625353,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_175258.jpg",
+      "filename": "20250225_175258.jpg",
+      "localPath": "assets/images/20250225_175258.jpg",
+      "webPath": "/assets/images/20250225_175258.jpg",
+      "usedBy": [
+        "product:carrot-cake:image_1"
+      ],
+      "bytes": 833006,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_20250227_203108.jpg",
+      "filename": "IMG_20250227_203108.jpg",
+      "localPath": "assets/images/IMG_20250227_203108.jpg",
+      "webPath": "/assets/images/IMG_20250227_203108.jpg",
+      "usedBy": [
+        "product:sweet-potato-pie:image_0"
+      ],
+      "bytes": 1309703,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_Sweet_Potato_Pie_1.jpg",
+      "filename": "LARGE_Sweet_Potato_Pie_1.jpg",
+      "localPath": "assets/images/LARGE_Sweet_Potato_Pie_1.jpg",
+      "webPath": "/assets/images/LARGE_Sweet_Potato_Pie_1.jpg",
+      "usedBy": [
+        "product:sweet-potato-pie:image_1"
+      ],
+      "bytes": 1670690,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/halfsheetcheesecake.jpg",
+      "filename": "halfsheetcheesecake.jpg",
+      "localPath": "assets/images/halfsheetcheesecake.jpg",
+      "webPath": "/assets/images/halfsheetcheesecake.jpg",
+      "usedBy": [
+        "product:1-2-sheet-cheesecake:image_0"
+      ],
+      "bytes": 30054,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_20250224_182410.heic",
+      "filename": "IMG_20250224_182410.heic",
+      "localPath": "assets/images/IMG_20250224_182410.heic",
+      "webPath": "/assets/images/IMG_20250224_182410.heic",
+      "usedBy": [
+        "product:cheesecake-parfaits-pint:image_0"
+      ],
+      "bytes": 834986,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/cheesecakecupcakes.jpg",
+      "filename": "cheesecakecupcakes.jpg",
+      "localPath": "assets/images/cheesecakecupcakes.jpg",
+      "webPath": "/assets/images/cheesecakecupcakes.jpg",
+      "usedBy": [
+        "product:cheesecake-cupcakes:image_0"
+      ],
+      "bytes": 973204,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/cupcakes-2.jpg",
+      "filename": "cupcakes-2.jpg",
+      "localPath": "assets/images/cupcakes-2.jpg",
+      "webPath": "/assets/images/cupcakes-2.jpg",
+      "usedBy": [
+        "product:cheesecake-cupcakes:image_1"
+      ],
+      "bytes": 12220,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/cheesecakecupck2.jpg",
+      "filename": "cheesecakecupck2.jpg",
+      "localPath": "assets/images/cheesecakecupck2.jpg",
+      "webPath": "/assets/images/cheesecakecupck2.jpg",
+      "usedBy": [
+        "product:cheesecake-cupcakes:image_2"
+      ],
+      "bytes": 26146,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/cheesecakecupck1.jpg",
+      "filename": "cheesecakecupck1.jpg",
+      "localPath": "assets/images/cheesecakecupck1.jpg",
+      "webPath": "/assets/images/cheesecakecupck1.jpg",
+      "usedBy": [
+        "product:cheesecake-cupcakes:image_3"
+      ],
+      "bytes": 36826,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_WhiteChocolatewithRaspberrySwirl_1.jpg",
+      "filename": "PERSONAL_WhiteChocolatewithRaspberrySwirl_1.jpg",
+      "localPath": "assets/images/PERSONAL_WhiteChocolatewithRaspberrySwirl_1.jpg",
+      "webPath": "/assets/images/PERSONAL_WhiteChocolatewithRaspberrySwirl_1.jpg",
+      "usedBy": [
+        "product:white-chocolate-w-raspberry-swirl-cheesecake:image_0"
+      ],
+      "bytes": 1020268,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/WhiteChocolateRaspberrySwirlCheesecake.jpg",
+      "filename": "WhiteChocolateRaspberrySwirlCheesecake.jpg",
+      "localPath": "assets/images/WhiteChocolateRaspberrySwirlCheesecake.jpg",
+      "webPath": "/assets/images/WhiteChocolateRaspberrySwirlCheesecake.jpg",
+      "usedBy": [
+        "product:white-chocolate-w-raspberry-swirl-cheesecake:image_1"
+      ],
+      "bytes": 1205101,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250226_133845.jpg",
+      "filename": "20250226_133845.jpg",
+      "localPath": "assets/images/20250226_133845.jpg",
+      "webPath": "/assets/images/20250226_133845.jpg",
+      "usedBy": [
+        "product:turtle-cheesecake:image_0"
+      ],
+      "bytes": 900242,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Turtle_Cheesecake_hero.jpg",
+      "filename": "Turtle_Cheesecake_hero.jpg",
+      "localPath": "assets/images/Turtle_Cheesecake_hero.jpg",
+      "webPath": "/assets/images/Turtle_Cheesecake_hero.jpg",
+      "usedBy": [
+        "product:turtle-cheesecake:image_1"
+      ],
+      "bytes": 256947,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_SweetPotato.jpg",
+      "filename": "PERSONAL_SweetPotato.jpg",
+      "localPath": "assets/images/PERSONAL_SweetPotato.jpg",
+      "webPath": "/assets/images/PERSONAL_SweetPotato.jpg",
+      "usedBy": [
+        "product:sweet-potato-w-house-topping-cheesecake:image_0"
+      ],
+      "bytes": 714028,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/strawberry_swirl_cheesecake.jpg",
+      "filename": "strawberry_swirl_cheesecake.jpg",
+      "localPath": "assets/images/strawberry_swirl_cheesecake.jpg",
+      "webPath": "/assets/images/strawberry_swirl_cheesecake.jpg",
+      "usedBy": [
+        "product:strawberry-swirl-cheesecake:image_0"
+      ],
+      "bytes": 55986,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_StrawberryShortcakeCheesecake.jpg",
+      "filename": "PERSONAL_StrawberryShortcakeCheesecake_59.jpg",
+      "localPath": "assets/images/PERSONAL_StrawberryShortcakeCheesecake_59.jpg",
+      "webPath": "/assets/images/PERSONAL_StrawberryShortcakeCheesecake_59.jpg",
+      "usedBy": [
+        "product:strawberry-shortcake-cheesecake:image_0"
+      ],
+      "bytes": 1276498,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_5938.jpg",
+      "filename": "IMG_5938.jpg",
+      "localPath": "assets/images/IMG_5938.jpg",
+      "webPath": "/assets/images/IMG_5938.jpg",
+      "usedBy": [
+        "product:strawberry-shortcake-cheesecake:image_1"
+      ],
+      "bytes": 1121226,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Snicker_sCheesecakePersonalsize.jpg",
+      "filename": "Snicker_sCheesecakePersonalsize.jpg",
+      "localPath": "assets/images/Snicker_sCheesecakePersonalsize.jpg",
+      "webPath": "/assets/images/Snicker_sCheesecakePersonalsize.jpg",
+      "usedBy": [
+        "product:snickers-chunk-cheesecake:image_0"
+      ],
+      "bytes": 100851,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Snicker_s_Cheesecake_-Large.jpg",
+      "filename": "Snicker_s_Cheesecake_-Large.jpg",
+      "localPath": "assets/images/Snicker_s_Cheesecake_-Large.jpg",
+      "webPath": "/assets/images/Snicker_s_Cheesecake_-Large.jpg",
+      "usedBy": [
+        "product:snickers-chunk-cheesecake:image_1"
+      ],
+      "bytes": 1561673,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_0734.jpg",
+      "filename": "IMG_0734.jpg",
+      "localPath": "assets/images/IMG_0734.jpg",
+      "webPath": "/assets/images/IMG_0734.jpg",
+      "usedBy": [
+        "product:salted-caramel-cheesecake:image_0"
+      ],
+      "bytes": 71201,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_0812.jpg",
+      "filename": "IMG_0812.jpg",
+      "localPath": "assets/images/IMG_0812.jpg",
+      "webPath": "/assets/images/IMG_0812.jpg",
+      "usedBy": [
+        "product:salted-caramel-cheesecake:image_1"
+      ],
+      "bytes": 77860,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250227_153844.heic",
+      "filename": "20250227_153844_65.heic",
+      "localPath": "assets/images/20250227_153844_65.heic",
+      "webPath": "/assets/images/20250227_153844_65.heic",
+      "usedBy": [
+        "product:reeses-chunk-cheesecake:image_0"
+      ],
+      "bytes": 841373,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Reese_sChunkCheesecake.png",
+      "filename": "Reese_sChunkCheesecake.png",
+      "localPath": "assets/images/Reese_sChunkCheesecake.png",
+      "webPath": "/assets/images/Reese_sChunkCheesecake.png",
+      "usedBy": [
+        "product:reeses-chunk-cheesecake:image_1"
+      ],
+      "bytes": 293039,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/personalredvelvetcheesecake.jpg",
+      "filename": "personalredvelvetcheesecake.jpg",
+      "localPath": "assets/images/personalredvelvetcheesecake.jpg",
+      "webPath": "/assets/images/personalredvelvetcheesecake.jpg",
+      "usedBy": [
+        "product:red-velvet-cheesecake:image_0"
+      ],
+      "bytes": 1193796,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_RedVelvetCheesecake_1.jpg",
+      "filename": "LARGE_RedVelvetCheesecake_1.jpg",
+      "localPath": "assets/images/LARGE_RedVelvetCheesecake_1.jpg",
+      "webPath": "/assets/images/LARGE_RedVelvetCheesecake_1.jpg",
+      "usedBy": [
+        "product:red-velvet-cheesecake:image_1"
+      ],
+      "bytes": 871184,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LargeRaspberry.jpg",
+      "filename": "LargeRaspberry.jpg",
+      "localPath": "assets/images/LargeRaspberry.jpg",
+      "webPath": "/assets/images/LargeRaspberry.jpg",
+      "usedBy": [
+        "product:raspberry-swirl-cheesecake:image_0"
+      ],
+      "bytes": 1317931,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_PumpkinCheesecake_fe473d56-53e9-4e70-93ea-f437f4e7a17d.jpg",
+      "filename": "PERSONAL_PumpkinCheesecake_fe473d56-53e9-4e70-93ea-f437f4e7a17d.jpg",
+      "localPath": "assets/images/PERSONAL_PumpkinCheesecake_fe473d56-53e9-4e70-93ea-f437f4e7a17d.jpg",
+      "webPath": "/assets/images/PERSONAL_PumpkinCheesecake_fe473d56-53e9-4e70-93ea-f437f4e7a17d.jpg",
+      "usedBy": [
+        "product:pumpkin-w-house-cheesecake:image_0"
+      ],
+      "bytes": 970865,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PineappleCheesecake.jpg",
+      "filename": "PineappleCheesecake.jpg",
+      "localPath": "assets/images/PineappleCheesecake.jpg",
+      "webPath": "/assets/images/PineappleCheesecake.jpg",
+      "usedBy": [
+        "product:pineapple-cheesecake:image_0"
+      ],
+      "bytes": 935425,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_122247.jpg",
+      "filename": "20250228_122247.jpg",
+      "localPath": "assets/images/20250228_122247.jpg",
+      "webPath": "/assets/images/20250228_122247.jpg",
+      "usedBy": [
+        "product:peanut-butter-delight-cheesecake:image_0"
+      ],
+      "bytes": 1337320,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Peanut_Butter_Delight_Cheesecake.jpg",
+      "filename": "Peanut_Butter_Delight_Cheesecake.jpg",
+      "localPath": "assets/images/Peanut_Butter_Delight_Cheesecake.jpg",
+      "webPath": "/assets/images/Peanut_Butter_Delight_Cheesecake.jpg",
+      "usedBy": [
+        "product:peanut-butter-delight-cheesecake:image_1"
+      ],
+      "bytes": 10426,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_20250227_203113.jpg",
+      "filename": "IMG_20250227_203113.jpg",
+      "localPath": "assets/images/IMG_20250227_203113.jpg",
+      "webPath": "/assets/images/IMG_20250227_203113.jpg",
+      "usedBy": [
+        "product:peaches-n-cream:image_0"
+      ],
+      "bytes": 575668,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_20250227_203114.jpg",
+      "filename": "IMG_20250227_203114.jpg",
+      "localPath": "assets/images/IMG_20250227_203114.jpg",
+      "webPath": "/assets/images/IMG_20250227_203114.jpg",
+      "usedBy": [
+        "product:peaches-n-cream:image_1"
+      ],
+      "bytes": 674451,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_PeachCheesecake1.jpg",
+      "filename": "LARGE_PeachCheesecake1.jpg",
+      "localPath": "assets/images/LARGE_PeachCheesecake1.jpg",
+      "webPath": "/assets/images/LARGE_PeachCheesecake1.jpg",
+      "usedBy": [
+        "product:peach-cheesecake:image_0"
+      ],
+      "bytes": 1094825,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250226_151807.jpg",
+      "filename": "20250226_151807.jpg",
+      "localPath": "assets/images/20250226_151807.jpg",
+      "webPath": "/assets/images/20250226_151807.jpg",
+      "usedBy": [
+        "product:oreo-cheesecake:image_0"
+      ],
+      "bytes": 785039,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250226_120314.jpg",
+      "filename": "20250226_120314.jpg",
+      "localPath": "assets/images/20250226_120314.jpg",
+      "webPath": "/assets/images/20250226_120314.jpg",
+      "usedBy": [
+        "product:oreo-cheesecake:image_1"
+      ],
+      "bytes": 707908,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250226_120222.jpg",
+      "filename": "20250226_120222.jpg",
+      "localPath": "assets/images/20250226_120222.jpg",
+      "webPath": "/assets/images/20250226_120222.jpg",
+      "usedBy": [
+        "product:oreo-cheesecake:image_2"
+      ],
+      "bytes": 706783,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121520.jpg",
+      "filename": "20250228_121520.jpg",
+      "localPath": "assets/images/20250228_121520.jpg",
+      "webPath": "/assets/images/20250228_121520.jpg",
+      "usedBy": [
+        "product:marble-cheesecake:image_0"
+      ],
+      "bytes": 1138108,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121649.jpg",
+      "filename": "20250228_121649.jpg",
+      "localPath": "assets/images/20250228_121649.jpg",
+      "webPath": "/assets/images/20250228_121649.jpg",
+      "usedBy": [
+        "product:marble-cheesecake:image_1"
+      ],
+      "bytes": 1638745,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121706.jpg",
+      "filename": "20250228_121706.jpg",
+      "localPath": "assets/images/20250228_121706.jpg",
+      "webPath": "/assets/images/20250228_121706.jpg",
+      "usedBy": [
+        "product:marble-cheesecake:image_2"
+      ],
+      "bytes": 1205255,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121713.jpg",
+      "filename": "20250228_121713.jpg",
+      "localPath": "assets/images/20250228_121713.jpg",
+      "webPath": "/assets/images/20250228_121713.jpg",
+      "usedBy": [
+        "product:marble-cheesecake:image_3"
+      ],
+      "bytes": 1516404,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/MangoMadnessCheesecake.jpg",
+      "filename": "MangoMadnessCheesecake.jpg",
+      "localPath": "assets/images/MangoMadnessCheesecake.jpg",
+      "webPath": "/assets/images/MangoMadnessCheesecake.jpg",
+      "usedBy": [
+        "product:mango-madness:image_0"
+      ],
+      "bytes": 39586,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LemonMeringuepersonalcheesecake.jpg",
+      "filename": "LemonMeringuepersonalcheesecake.jpg",
+      "localPath": "assets/images/LemonMeringuepersonalcheesecake.jpg",
+      "webPath": "/assets/images/LemonMeringuepersonalcheesecake.jpg",
+      "usedBy": [
+        "product:lemon-meringue:image_0"
+      ],
+      "bytes": 66293,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_Lemon_Meringue.webp",
+      "filename": "LARGE_Lemon_Meringue.webp",
+      "localPath": "assets/images/LARGE_Lemon_Meringue.webp",
+      "webPath": "/assets/images/LARGE_Lemon_Meringue.webp",
+      "usedBy": [
+        "product:lemon-meringue:image_1"
+      ],
+      "bytes": 16092,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_LemonBlueberryCheesecake.jpg",
+      "filename": "PERSONAL_LemonBlueberryCheesecake.jpg",
+      "localPath": "assets/images/PERSONAL_LemonBlueberryCheesecake.jpg",
+      "webPath": "/assets/images/PERSONAL_LemonBlueberryCheesecake.jpg",
+      "usedBy": [
+        "product:lemon-blueberry-cheesecake:image_0"
+      ],
+      "bytes": 1305203,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_KeyLimeCheesecake_85ee230e-92ab-4b0e-ac19-7dc3b4ea3f67.jpg",
+      "filename": "LARGE_KeyLimeCheesecake_85ee230e-92ab-4b0e-ac19-7dc3b4ea3f67.jpg",
+      "localPath": "assets/images/LARGE_KeyLimeCheesecake_85ee230e-92ab-4b0e-ac19-7dc3b4ea3f67.jpg",
+      "webPath": "/assets/images/LARGE_KeyLimeCheesecake_85ee230e-92ab-4b0e-ac19-7dc3b4ea3f67.jpg",
+      "usedBy": [
+        "product:key:image_0"
+      ],
+      "bytes": 45705,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/German_sChocolateCheesecake.jpg",
+      "filename": "German_sChocolateCheesecake.jpg",
+      "localPath": "assets/images/German_sChocolateCheesecake.jpg",
+      "webPath": "/assets/images/German_sChocolateCheesecake.jpg",
+      "usedBy": [
+        "product:germans-chocolate-cheesecake:image_0"
+      ],
+      "bytes": 18725,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/EggNog1.jpg",
+      "filename": "EggNog1.jpg",
+      "localPath": "assets/images/EggNog1.jpg",
+      "webPath": "/assets/images/EggNog1.jpg",
+      "usedBy": [
+        "product:egg-nog-cheesecake:image_0"
+      ],
+      "bytes": 1188283,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250226_151719.jpg",
+      "filename": "20250226_151719.jpg",
+      "localPath": "assets/images/20250226_151719.jpg",
+      "webPath": "/assets/images/20250226_151719.jpg",
+      "usedBy": [
+        "product:dark-chocolate-with-raspberry-swirl-cheesecake:image_0"
+      ],
+      "bytes": 692361,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_CoconutMango.webp",
+      "filename": "LARGE_CoconutMango.webp",
+      "localPath": "assets/images/LARGE_CoconutMango.webp",
+      "webPath": "/assets/images/LARGE_CoconutMango.webp",
+      "usedBy": [
+        "product:coconut-mango-cheesecake:image_0"
+      ],
+      "bytes": 13514,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_CoconutMango_92c4ba98-7d3a-42a5-a57d-6ec62cc3dc41.webp",
+      "filename": "LARGE_CoconutMango_92c4ba98-7d3a-42a5-a57d-6ec62cc3dc41.webp",
+      "localPath": "assets/images/LARGE_CoconutMango_92c4ba98-7d3a-42a5-a57d-6ec62cc3dc41.webp",
+      "webPath": "/assets/images/LARGE_CoconutMango_92c4ba98-7d3a-42a5-a57d-6ec62cc3dc41.webp",
+      "usedBy": [
+        "product:coconut-cheesecake:image_0"
+      ],
+      "bytes": 13514,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/CinnaRole_Deluxe_Personal_Cheesecakes_2.27.24-5_105e94f0-3cd4-4fb6-9491-7f8a7e546099.jpg",
+      "filename": "CinnaRole_Deluxe_Personal_Cheesecakes_2.27.24-5_105e94f0-3cd4-4fb6-9491-7f8a7e546099.jpg",
+      "localPath": "assets/images/CinnaRole_Deluxe_Personal_Cheesecakes_2.27.24-5_105e94f0-3cd4-4fb6-9491-7f8a7e546099.jpg",
+      "webPath": "/assets/images/CinnaRole_Deluxe_Personal_Cheesecakes_2.27.24-5_105e94f0-3cd4-4fb6-9491-7f8a7e546099.jpg",
+      "usedBy": [
+        "product:cinnaroll-deluxe-cheesecake:image_0"
+      ],
+      "bytes": 1007675,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/CinnarollCheesecake.jpg",
+      "filename": "CinnarollCheesecake.jpg",
+      "localPath": "assets/images/CinnarollCheesecake.jpg",
+      "webPath": "/assets/images/CinnarollCheesecake.jpg",
+      "usedBy": [
+        "product:cinnaroll-deluxe-cheesecake:image_1"
+      ],
+      "bytes": 86120,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_ChunkyMonkey.jpg",
+      "filename": "LARGE_ChunkyMonkey.jpg",
+      "localPath": "assets/images/LARGE_ChunkyMonkey.jpg",
+      "webPath": "/assets/images/LARGE_ChunkyMonkey.jpg",
+      "usedBy": [
+        "product:chunky-monkey-cheesecake:image_0"
+      ],
+      "bytes": 1821521,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/chocolate_ganache_large_d37ae560-2b00-4e29-a7fe-991dcb920ffe.jpg",
+      "filename": "chocolate_ganache_large_d37ae560-2b00-4e29-a7fe-991dcb920ffe.jpg",
+      "localPath": "assets/images/chocolate_ganache_large_d37ae560-2b00-4e29-a7fe-991dcb920ffe.jpg",
+      "webPath": "/assets/images/chocolate_ganache_large_d37ae560-2b00-4e29-a7fe-991dcb920ffe.jpg",
+      "usedBy": [
+        "product:chocolate-ganache-cheesecake:image_0"
+      ],
+      "bytes": 92631,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/PERSONAL_Variety_Apple_Carmel_Walnut_1.jpg",
+      "filename": "PERSONAL_Variety_Apple_Carmel_Walnut_1.jpg",
+      "localPath": "assets/images/PERSONAL_Variety_Apple_Carmel_Walnut_1.jpg",
+      "webPath": "/assets/images/PERSONAL_Variety_Apple_Carmel_Walnut_1.jpg",
+      "usedBy": [
+        "product:apple-caramel-walnut-cheesecake:image_0"
+      ],
+      "bytes": 538779,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/AppleCarmelWalnutCheesecake.jpg",
+      "filename": "AppleCarmelWalnutCheesecake.jpg",
+      "localPath": "assets/images/AppleCarmelWalnutCheesecake.jpg",
+      "webPath": "/assets/images/AppleCarmelWalnutCheesecake.jpg",
+      "usedBy": [
+        "product:apple-caramel-walnut-cheesecake:image_1"
+      ],
+      "bytes": 1186892,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/ChocolateDrizzleCheesecake.jpg",
+      "filename": "ChocolateDrizzleCheesecake.jpg",
+      "localPath": "assets/images/ChocolateDrizzleCheesecake.jpg",
+      "webPath": "/assets/images/ChocolateDrizzleCheesecake.jpg",
+      "usedBy": [
+        "product:chocolate-drizzle-cheesecake:image_0"
+      ],
+      "bytes": 1469591,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/ChocolateChipCookieDoughCheesecake.jpg",
+      "filename": "ChocolateChipCookieDoughCheesecake.jpg",
+      "localPath": "assets/images/ChocolateChipCookieDoughCheesecake.jpg",
+      "webPath": "/assets/images/ChocolateChipCookieDoughCheesecake.jpg",
+      "usedBy": [
+        "product:chocolate-chip-cookie-cheesecake-c4:image_0"
+      ],
+      "bytes": 80225,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121756.jpg",
+      "filename": "20250228_121756.jpg",
+      "localPath": "assets/images/20250228_121756.jpg",
+      "webPath": "/assets/images/20250228_121756.jpg",
+      "usedBy": [
+        "product:chocolate-w-chocolate-house-topping:image_0"
+      ],
+      "bytes": 1706742,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_121817.jpg",
+      "filename": "20250228_121817.jpg",
+      "localPath": "assets/images/20250228_121817.jpg",
+      "webPath": "/assets/images/20250228_121817.jpg",
+      "usedBy": [
+        "product:chocolate-w-chocolate-house-topping:image_1"
+      ],
+      "bytes": 1632968,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_ChocolatewithChocolateHouse.jpg",
+      "filename": "LARGE_ChocolatewithChocolateHouse.jpg",
+      "localPath": "assets/images/LARGE_ChocolatewithChocolateHouse.jpg",
+      "webPath": "/assets/images/LARGE_ChocolatewithChocolateHouse.jpg",
+      "usedBy": [
+        "product:chocolate-w-chocolate-house-topping:image_2"
+      ],
+      "bytes": 1297242,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/personal_cherry_cheesecake.jpg",
+      "filename": "personal_cherry_cheesecake.jpg",
+      "localPath": "assets/images/personal_cherry_cheesecake.jpg",
+      "webPath": "/assets/images/personal_cherry_cheesecake.jpg",
+      "usedBy": [
+        "product:cherry-cheesecake:image_0"
+      ],
+      "bytes": 1347061,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/CherryCheesecake_96ffe728-7d76-45ca-be5b-a4b1637bcc48.jpg",
+      "filename": "CherryCheesecake_96ffe728-7d76-45ca-be5b-a4b1637bcc48.jpg",
+      "localPath": "assets/images/CherryCheesecake_96ffe728-7d76-45ca-be5b-a4b1637bcc48.jpg",
+      "webPath": "/assets/images/CherryCheesecake_96ffe728-7d76-45ca-be5b-a4b1637bcc48.jpg",
+      "usedBy": [
+        "product:cherry-cheesecake:image_1"
+      ],
+      "bytes": 80960,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250225_152646.jpg",
+      "filename": "20250225_152646.jpg",
+      "localPath": "assets/images/20250225_152646.jpg",
+      "webPath": "/assets/images/20250225_152646.jpg",
+      "usedBy": [
+        "product:caramel-drizzle-cheesecake:image_0"
+      ],
+      "bytes": 699043,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Caramel_Drizzle_Cheesecake_wide.jpg",
+      "filename": "Caramel_Drizzle_Cheesecake_wide_108.jpg",
+      "localPath": "assets/images/Caramel_Drizzle_Cheesecake_wide_108.jpg",
+      "webPath": "/assets/images/Caramel_Drizzle_Cheesecake_wide_108.jpg",
+      "usedBy": [
+        "product:caramel-drizzle-cheesecake:image_1"
+      ],
+      "bytes": 162616,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/BrowniewithFudgeDrizzleCheesecake.jpg",
+      "filename": "BrowniewithFudgeDrizzleCheesecake.jpg",
+      "localPath": "assets/images/BrowniewithFudgeDrizzleCheesecake.jpg",
+      "webPath": "/assets/images/BrowniewithFudgeDrizzleCheesecake.jpg",
+      "usedBy": [
+        "product:brownie-w-fudge-drizzle-cheesecake:image_0"
+      ],
+      "bytes": 36900,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Blueberry_Swirl_-_Personal_Size_25a85171-9394-43a1-8111-fd6526aea408.jpg",
+      "filename": "Blueberry_Swirl_-_Personal_Size_25a85171-9394-43a1-8111-fd6526aea408.jpg",
+      "localPath": "assets/images/Blueberry_Swirl_-_Personal_Size_25a85171-9394-43a1-8111-fd6526aea408.jpg",
+      "webPath": "/assets/images/Blueberry_Swirl_-_Personal_Size_25a85171-9394-43a1-8111-fd6526aea408.jpg",
+      "usedBy": [
+        "product:blueberry-cheescake:image_0"
+      ],
+      "bytes": 52697,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Large_Blueberry_Cheesecake.jpg",
+      "filename": "Large_Blueberry_Cheesecake.jpg",
+      "localPath": "assets/images/Large_Blueberry_Cheesecake.jpg",
+      "webPath": "/assets/images/Large_Blueberry_Cheesecake.jpg",
+      "usedBy": [
+        "product:blueberry-cheescake:image_1"
+      ],
+      "bytes": 1648287,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_123412.jpg",
+      "filename": "20250228_123412.jpg",
+      "localPath": "assets/images/20250228_123412.jpg",
+      "webPath": "/assets/images/20250228_123412.jpg",
+      "usedBy": [
+        "product:black-forest-cheesecake:image_0"
+      ],
+      "bytes": 1647437,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250228_123431.jpg",
+      "filename": "20250228_123431.jpg",
+      "localPath": "assets/images/20250228_123431.jpg",
+      "webPath": "/assets/images/20250228_123431.jpg",
+      "usedBy": [
+        "product:black-forest-cheesecake:image_1"
+      ],
+      "bytes": 1482209,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/Banana_Pudding_Cheesecake-_Personal_Size.png",
+      "filename": "Banana_Pudding_Cheesecake-_Personal_Size_114.png",
+      "localPath": "assets/images/Banana_Pudding_Cheesecake-_Personal_Size_114.png",
+      "webPath": "/assets/images/Banana_Pudding_Cheesecake-_Personal_Size_114.png",
+      "usedBy": [
+        "product:banana-pudding-cheesecake:image_0"
+      ],
+      "bytes": 189594,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/LARGE_BananaCheesecake_0ce30670-8f83-4bf3-83f2-75486235da91.jpg",
+      "filename": "LARGE_BananaCheesecake_0ce30670-8f83-4bf3-83f2-75486235da91.jpg",
+      "localPath": "assets/images/LARGE_BananaCheesecake_0ce30670-8f83-4bf3-83f2-75486235da91.jpg",
+      "webPath": "/assets/images/LARGE_BananaCheesecake_0ce30670-8f83-4bf3-83f2-75486235da91.jpg",
+      "usedBy": [
+        "product:banana-pudding-cheesecake:image_1"
+      ],
+      "bytes": 774914,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_0600.jpg",
+      "filename": "IMG_0600.jpg",
+      "localPath": "assets/images/IMG_0600.jpg",
+      "webPath": "/assets/images/IMG_0600.jpg",
+      "usedBy": [
+        "product:apple-ala-mode-cheesecake:image_0"
+      ],
+      "bytes": 53290,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/AppleAlaModeCheesecake.jpg",
+      "filename": "AppleAlaModeCheesecake.jpg",
+      "localPath": "assets/images/AppleAlaModeCheesecake.jpg",
+      "webPath": "/assets/images/AppleAlaModeCheesecake.jpg",
+      "usedBy": [
+        "product:apple-ala-mode-cheesecake:image_1"
+      ],
+      "bytes": 1207567,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/8.11.21AlmondJoyCheesecake-Personal-9.jpg",
+      "filename": "8.11.21AlmondJoyCheesecake-Personal-9.jpg",
+      "localPath": "assets/images/8.11.21AlmondJoyCheesecake-Personal-9.jpg",
+      "webPath": "/assets/images/8.11.21AlmondJoyCheesecake-Personal-9.jpg",
+      "usedBy": [
+        "product:almond-joy-cheesecake:image_0"
+      ],
+      "bytes": 1102453,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250227_101621.jpg",
+      "filename": "20250227_101621.jpg",
+      "localPath": "assets/images/20250227_101621.jpg",
+      "webPath": "/assets/images/20250227_101621.jpg",
+      "usedBy": [
+        "product:amaretto-cheesecake:image_0"
+      ],
+      "bytes": 850613,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/20250227_104845.heic",
+      "filename": "20250227_104845_120.heic",
+      "localPath": "assets/images/20250227_104845_120.heic",
+      "webPath": "/assets/images/20250227_104845_120.heic",
+      "usedBy": [
+        "product:original-cheesecake:image_0"
+      ],
+      "bytes": 570880,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/7inchOriginalCheesecake.jpg",
+      "filename": "7inchOriginalCheesecake.jpg",
+      "localPath": "assets/images/7inchOriginalCheesecake.jpg",
+      "webPath": "/assets/images/7inchOriginalCheesecake.jpg",
+      "usedBy": [
+        "product:original-cheesecake:image_1"
+      ],
+      "bytes": 53624,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_0784.jpg",
+      "filename": "IMG_0784.jpg",
+      "localPath": "assets/images/IMG_0784.jpg",
+      "webPath": "/assets/images/IMG_0784.jpg",
+      "usedBy": [
+        "product:original-cheesecake:image_2"
+      ],
+      "bytes": 51479,
+      "contentType": "image/jpeg"
+    },
+    {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0730/3279/4371/files/IMG_20250227_203116.jpg",
+      "filename": "IMG_20250227_203116.jpg",
+      "localPath": "assets/images/IMG_20250227_203116.jpg",
+      "webPath": "/assets/images/IMG_20250227_203116.jpg",
+      "usedBy": [
+        "product:original-cheesecake:image_3"
+      ],
+      "bytes": 554166,
+      "contentType": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yhanne&#39;s House of Cheesecakes — Splash</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bronze-gold': '#AB8C52',
+        'creamy-ivory': '#FBF6EC',
+        'chocolate-brown': '#3B2A20',
+        'raspberry-pink': '#E0457B',
+        'soft-green': '#4CAF7A',
+        'light-primary': '#755A25',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F5E9D3',
+        'light-on-primary-container': '#3B2A20',
+        'light-secondary': '#615E57',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE7D8',
+        'light-on-secondary-container': '#3B2A20',
+        'light-tertiary': '#B31F5A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFECEF',
+        'light-on-tertiary-container': '#66002D',
+        'light-success': '#23784A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#E3F6EB',
+        'light-on-success-container': '#14492C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF6EC',
+        'light-on-background': '#3B2A20',
+        'light-surface': '#FBF6EC',
+        'light-surface-dim': '#EFE7D8',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F1E3',
+        'light-surface-container': '#F3E9D8',
+        'light-surface-container-high': '#EDE1CC',
+        'light-surface-container-highest': '#E5D7BE',
+        'light-on-surface': '#3B2A20',
+        'light-on-surface-variant': '#6B574B',
+        'light-outline': '#8C7768',
+        'light-outline-variant': '#E4D8C5',
+        'dark-primary': '#E5C282',
+        'dark-on-primary': '#2C1E05',
+        'dark-primary-container': '#47371D',
+        'dark-on-primary-container': '#FFDEA5',
+        'dark-secondary': '#CAC6BD',
+        'dark-on-secondary': '#24222E',
+        'dark-secondary-container': '#312E42',
+        'dark-on-secondary-container': '#E8E2D6',
+        'dark-tertiary': '#FF85A7',
+        'dark-on-tertiary': '#590027',
+        'dark-tertiary-container': '#5A1935',
+        'dark-on-tertiary-container': '#FFD9E0',
+        'dark-success': '#6AD199',
+        'dark-on-success': '#0D3820',
+        'dark-success-container': '#1C4430',
+        'dark-on-success-container': '#C8F3DA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161522',
+        'dark-on-background': '#F7EFE6',
+        'dark-surface': '#161522',
+        'dark-surface-dim': '#12111C',
+        'dark-surface-bright': '#2E2B40',
+        'dark-surface-container-lowest': '#1C1A2A',
+        'dark-surface-container-low': '#211F31',
+        'dark-surface-container': '#272438',
+        'dark-surface-container-high': '#302D44',
+        'dark-surface-container-highest': '#3A3752',
+        'dark-on-surface': '#F7EFE6',
+        'dark-on-surface-variant': '#C7BEB4',
+        'dark-outline': '#938B83',
+        'dark-outline-variant': '#38344E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[884px] bg-light-surface text-light-on-surface font-body flex justify-center" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <main class="w-full max-w-[390px] min-h-[884px] bg-gradient-to-b from-bronze-gold via-light-primary-container to-creamy-ivory flex flex-col items-center justify-between px-gutter-lg py-12 text-center" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="w-full flex justify-center pt-4">
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface shadow-sm">
+        <span class="material-symbols-outlined text-[16px] text-light-success" aria-hidden="true">storefront</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Clayton, NJ · Same-day pickup only</span>
+      </span>
+    </div>
+
+    <section class="flex flex-col items-center gap-gutter-md my-auto">
+      <div class="w-28 h-28 rounded-full bg-light-surface-container-lowest shadow-lg flex items-center justify-center border-2 border-bronze-gold/40">
+        <svg class="w-16 h-16 text-chocolate-brown" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M12 36L52 24L48 48H12V36Z" fill="#AB8C52" fill-opacity="0.28" stroke="#3B2A20" stroke-width="2.5" stroke-linejoin="round"></path>
+          <path d="M12 42H49" stroke="#3B2A20" stroke-width="2.5" stroke-linecap="round"></path>
+          <circle cx="32" cy="21" r="5" fill="#E0457B"></circle>
+          <path d="M29 17C30 13 34 11 37 12" stroke="#4CAF7A" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-xs">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-chocolate-brown text-balance">
+          Yhanne&#39;s House of Cheesecakes
+        </h1>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant text-pretty max-w-[280px]">
+          &#34;The Taste of Love in Every Bite.&#34;
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-gutter-sm pt-2">
+        <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">50+ Scratch Flavors</span>
+        <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">Family Bakery</span>
+      </div>
+    </section>
+
+    <footer class="w-full flex flex-col gap-gutter-sm">
+      <a href="../home/Home.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary shadow-md hover:opacity-95 active:scale-95 transition-transform duration-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore today&#39;s menu</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+        835 N. Delsea Dr., Clayton, NJ · Open Tue–Sat
+      </p>
+    </footer>
+  </main>
+
+
+</body></html>

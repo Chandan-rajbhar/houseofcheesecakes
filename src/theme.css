@@ -1,0 +1,271 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+html[data-theme='creamy-ivory'] {
+  --color-bg-rgb: 251 246 236;
+  --color-surface-rgb: 255 255 255;
+  --color-surface-low-rgb: 248 241 227;
+  --color-surface-high-rgb: 237 225 204;
+  --color-hero-rgb: 171 140 82;
+  --color-primary-rgb: 117 90 37;
+  --color-on-primary-rgb: 255 255 255;
+  --color-primary-container-rgb: 245 233 211;
+  --color-on-primary-container-rgb: 59 42 32;
+  --color-tertiary-rgb: 179 31 90;
+  --color-on-tertiary-rgb: 255 255 255;
+  --color-tertiary-container-rgb: 255 236 239;
+  --color-on-tertiary-container-rgb: 102 0 45;
+  --color-success-rgb: 35 120 74;
+  --color-on-success-rgb: 255 255 255;
+  --color-success-container-rgb: 227 246 235;
+  --color-on-success-container-rgb: 20 73 44;
+  --color-error-rgb: 186 26 26;
+  --color-error-container-rgb: 255 218 214;
+  --color-on-error-container-rgb: 147 0 10;
+  --color-ink-rgb: 59 42 32;
+  --color-muted-rgb: 107 87 75;
+  --color-border-rgb: 228 216 197;
+  --color-gold-rgb: 171 140 82;
+  --color-shadow-rgb: 59 42 32;
+  --color-bezel-rgb: 22 20 26;
+  --color-desktop-bg-rgb: 239 231 216;
+  color-scheme: light;
+}
+
+html[data-theme='evening-bakery'] {
+  --color-bg-rgb: 22 21 34;
+  --color-surface-rgb: 33 31 49;
+  --color-surface-low-rgb: 28 26 42;
+  --color-surface-high-rgb: 48 45 68;
+  --color-hero-rgb: 71 55 29;
+  --color-primary-rgb: 229 194 130;
+  --color-on-primary-rgb: 44 30 5;
+  --color-primary-container-rgb: 71 55 29;
+  --color-on-primary-container-rgb: 255 222 165;
+  --color-tertiary-rgb: 255 133 167;
+  --color-on-tertiary-rgb: 89 0 39;
+  --color-tertiary-container-rgb: 90 25 53;
+  --color-on-tertiary-container-rgb: 255 217 224;
+  --color-success-rgb: 106 209 153;
+  --color-on-success-rgb: 13 56 32;
+  --color-success-container-rgb: 28 68 48;
+  --color-on-success-container-rgb: 200 243 218;
+  --color-error-rgb: 255 180 171;
+  --color-error-container-rgb: 147 0 10;
+  --color-on-error-container-rgb: 255 218 214;
+  --color-ink-rgb: 247 239 230;
+  --color-muted-rgb: 199 190 180;
+  --color-border-rgb: 56 52 78;
+  --color-gold-rgb: 229 194 130;
+  --color-shadow-rgb: 5 4 12;
+  --color-bezel-rgb: 16 15 24;
+  --color-desktop-bg-rgb: 14 13 21;
+  color-scheme: dark;
+}
+
+html[data-theme='cinnamon-roast'] {
+  --color-bg-rgb: 34 24 19;
+  --color-surface-rgb: 47 34 27;
+  --color-surface-low-rgb: 40 29 23;
+  --color-surface-high-rgb: 64 47 38;
+  --color-hero-rgb: 138 103 53;
+  --color-primary-rgb: 222 178 110;
+  --color-on-primary-rgb: 42 26 11;
+  --color-primary-container-rgb: 77 56 36;
+  --color-on-primary-container-rgb: 252 224 180;
+  --color-tertiary-rgb: 242 125 162;
+  --color-on-tertiary-rgb: 77 7 35;
+  --color-tertiary-container-rgb: 84 31 50;
+  --color-on-tertiary-container-rgb: 255 214 227;
+  --color-success-rgb: 108 207 154;
+  --color-on-success-rgb: 12 51 30;
+  --color-success-container-rgb: 29 66 46;
+  --color-on-success-container-rgb: 204 244 221;
+  --color-error-rgb: 255 180 171;
+  --color-error-container-rgb: 130 22 22;
+  --color-on-error-container-rgb: 255 218 214;
+  --color-ink-rgb: 250 241 230;
+  --color-muted-rgb: 204 186 171;
+  --color-border-rgb: 79 61 50;
+  --color-gold-rgb: 222 178 110;
+  --color-shadow-rgb: 10 6 4;
+  --color-bezel-rgb: 20 14 11;
+  --color-desktop-bg-rgb: 22 16 13;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  font-family: 'Roboto Flex', 'Roboto', system-ui, -apple-system, sans-serif;
+  background-color: rgb(var(--color-bg-rgb));
+  color: rgb(var(--color-ink-rgb));
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+/* Mobile-first full viewport shell (keyboard/address-bar safe via --app-h) */
+.desktop-stage {
+  height: 100%;
+  width: 100%;
+}
+
+.phone-bezel,
+.phone-screen-wrap {
+  height: 100%;
+  width: 100%;
+}
+
+#app-shell {
+  position: fixed;
+  inset: 0;
+  height: var(--app-h, 100%);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: rgb(var(--color-bg-rgb));
+  color: rgb(var(--color-ink-rgb));
+}
+
+/* Hide scrollbars everywhere inside the shell */
+#app-shell,
+#app-shell * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#app-shell::-webkit-scrollbar,
+#app-shell *::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Tablet scoped multi-column grid (avoids desktop >=1025px matching md:) */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* Desktop preview: centered 390x844 phone bezel */
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+  .desktop-stage {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+      circle at 50% 25%,
+      rgb(var(--color-surface-low-rgb)) 0%,
+      rgb(var(--color-desktop-bg-rgb)) 100%
+    );
+    overflow: hidden;
+  }
+
+  .phone-bezel {
+    width: auto;
+    height: auto;
+    padding: 14px;
+    border-radius: 52px;
+    background-color: rgb(var(--color-bezel-rgb));
+    box-shadow: 0 28px 70px -12px rgba(0, 0, 0, 0.55), inset 0 0 0 2px rgba(255, 255, 255, 0.08);
+    transform: scale(var(--frame-scale, 0.88));
+    transform-origin: center center;
+    position: relative;
+  }
+
+  .phone-screen-wrap {
+    width: 390px;
+    height: 844px;
+    border-radius: 40px;
+    overflow: hidden;
+    position: relative;
+    background-color: rgb(var(--color-bg-rgb));
+  }
+
+  #app-shell {
+    position: relative;
+    inset: auto;
+    width: 390px;
+    height: 844px;
+  }
+}
+
+/* Native-like micro-interactions */
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 180ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up,
+  .animate-fade-in {
+    animation: none;
+  }
+}
