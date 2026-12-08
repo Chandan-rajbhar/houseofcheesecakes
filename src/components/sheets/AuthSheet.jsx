@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { BottomSheet } from './BottomSheet.jsx';
 import { Button } from '../ui/Button.jsx';
+import { Badge } from '../ui/Badge.jsx';
 
 export function AuthSheet({ isOpen, onClose, customer, onSaveCustomer, onSignOut }) {
   const [name, setName] = useState(customer?.name || '');
@@ -9,7 +10,7 @@ export function AuthSheet({ isOpen, onClose, customer, onSaveCustomer, onSignOut
 
   useEffect(() => {
     if (isOpen) {
-      setName(customer?.name === 'Customer' ? '' : customer?.name || '');
+      setName(customer?.name || '');
       setEmail(customer?.email || '');
       setPhone(customer?.phone || '');
     }
@@ -53,6 +54,19 @@ export function AuthSheet({ isOpen, onClose, customer, onSaveCustomer, onSignOut
       }
     >
       <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+        {customer?.signedIn && (
+          <div className="rounded-xl bg-surface-low p-3 flex items-center justify-between gap-2">
+            <div className="min-w-0">
+              <p className="text-sm font-extrabold text-ink truncate">{customer.name}</p>
+              {customer.email && (
+                <p className="text-xs text-muted truncate">{customer.email}</p>
+              )}
+            </div>
+            <Badge tone="success" dot>
+              Logged in
+            </Badge>
+          </div>
+        )}
         <label className="flex flex-col gap-1">
           <span className="text-xs font-bold text-muted">Full Name</span>
           <input

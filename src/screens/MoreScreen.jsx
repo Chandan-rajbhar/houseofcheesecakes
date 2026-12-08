@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import siteContent from '../../data/site_content.json';
-import { BRAND_CONFIG } from '../config.js';
 import { SafeImage } from '../components/ui/SafeImage.jsx';
 import { Badge } from '../components/ui/Badge.jsx';
 
@@ -8,8 +7,6 @@ export function MoreScreen({
   customer,
   onOpenAuth,
   onReplaySplash,
-  theme,
-  onChangeTheme,
   hoursOverride,
   onChangeHoursOverride,
   ordersCount,
@@ -110,30 +107,6 @@ export function MoreScreen({
             </span>
           </button>
         ))}
-      </section>
-
-      {/* Light / Dark Appearance */}
-      <section className="rounded-xl bg-surface p-4 shadow-card flex items-center justify-between gap-3">
-        <span className="text-xs font-extrabold text-ink">Appearance</span>
-        <div className="flex gap-2">
-          {BRAND_CONFIG.themePresets.map((preset) => {
-            const active = theme === preset.id;
-            return (
-              <button
-                key={preset.id}
-                type="button"
-                onClick={() => onChangeTheme(preset.id)}
-                className={`min-h-[36px] px-4 rounded-full text-xs font-bold border ${
-                  active
-                    ? 'bg-primary text-on-primary border-primary'
-                    : 'bg-surface-low text-ink border-border'
-                }`}
-              >
-                {preset.name}
-              </button>
-            );
-          })}
-        </div>
       </section>
 
       {/* Store Hours Preview Mode */}

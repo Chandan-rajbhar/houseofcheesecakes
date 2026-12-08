@@ -36,13 +36,12 @@ const STICKY_CTA_SCREENS = new Set(['product-detail', 'checkout']);
 export default function App() {
   useAppShell();
 
-  const [theme, setTheme] = useLocalStorage('yhanne_theme', 'creamy-ivory');
   const [hasSeenSplash, setHasSeenSplash] = useLocalStorage('yhanne_splash_seen_v2', false);
-  const [customer, setCustomer] = useLocalStorage('yhanne_customer_v2', {
+  const [customer, setCustomer] = useLocalStorage('yhanne_customer_usa_v2', {
     signedIn: true,
-    name: 'Customer',
-    email: '',
-    phone: '',
+    name: 'Sarah Jenkins',
+    email: 'sarah.jenkins@example.com',
+    phone: '+1 (856) 555-0194',
   });
   const [cart, setCart] = useLocalStorage('yhanne_cart_v2', []);
   const [orders, setOrders] = useLocalStorage('yhanne_orders_v2', []);
@@ -70,8 +69,16 @@ export default function App() {
   const mainRef = useRef(null);
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-  }, [theme]);
+    document.documentElement.setAttribute('data-theme', 'creamy-ivory');
+    try {
+      window.localStorage.removeItem('yhanne_profile');
+      window.localStorage.removeItem('yhanne_customer_v2');
+      window.localStorage.removeItem('yhanne_customer_v3');
+      window.localStorage.removeItem('yhanne_customer_us_v1');
+    } catch {
+      // ignore
+    }
+  }, []);
 
   useEffect(() => {
     let mounted = true;
@@ -325,8 +332,6 @@ export default function App() {
                       navProgressKey: 0,
                     })
                   }
-                  theme={theme}
-                  onChangeTheme={setTheme}
                   hoursOverride={hoursOverride}
                   onChangeHoursOverride={setHoursOverride}
                   ordersCount={orders.length}
