@@ -61,21 +61,33 @@ export function HomeScreen({
 
       {/* Hero Section */}
       <section className="px-4">
-        <div className="rounded-xl bg-surface shadow-card overflow-hidden flex flex-col">
-          <div className="relative">
-            <SafeImage
-              src={hero.localImage}
-              alt={hero.heading}
-              loading="eager"
-              className="w-full h-44 object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/25 to-transparent flex flex-col justify-end p-4">
-              <h2 className="text-xl font-extrabold text-on-primary leading-tight">
+        <button
+          type="button"
+          onClick={() => onOpenCatalog({ category: 'all' })}
+          className="w-full text-left rounded-2xl shadow-card relative overflow-hidden active:scale-[0.99] transition-transform block"
+        >
+          <SafeImage
+            src={hero.localImage}
+            alt={hero.heading}
+            loading="eager"
+            className="w-full h-44 object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-bezel/80 via-bezel/30 to-transparent px-4 py-4 flex flex-col justify-end gap-2 items-start">
+            <div>
+              <h2 className="text-[21px] font-extrabold leading-tight text-white max-w-[250px] drop-shadow-sm">
                 {hero.heading}
               </h2>
+              <p className="text-xs font-semibold text-white/90 mt-0.5">
+                {over50Flavors.heading}
+              </p>
             </div>
+
+            <span className="inline-flex items-center gap-1 text-xs font-extrabold text-primary-container">
+              <span>Shop All Products</span>
+              <span aria-hidden="true">→</span>
+            </span>
           </div>
-        </div>
+        </button>
       </section>
 
       {/* Customer Favorites */}

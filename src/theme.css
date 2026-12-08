@@ -31,6 +31,10 @@ html[data-theme='creamy-ivory'] {
   --color-shadow-rgb: 59 42 32;
   --color-bezel-rgb: 22 20 26;
   --color-desktop-bg-rgb: 239 231 216;
+  --color-banner-bg-rgb: 86 43 22;
+  --color-banner-ink-rgb: 251 246 236;
+  --color-banner-badge-rgb: 229 170 74;
+  --color-banner-crust-rgb: 148 92 52;
   color-scheme: light;
 }
 
@@ -62,6 +66,10 @@ html[data-theme='evening-bakery'] {
   --color-shadow-rgb: 5 4 12;
   --color-bezel-rgb: 16 15 24;
   --color-desktop-bg-rgb: 14 13 21;
+  --color-banner-bg-rgb: 56 38 28;
+  --color-banner-ink-rgb: 251 246 236;
+  --color-banner-badge-rgb: 229 194 130;
+  --color-banner-crust-rgb: 148 92 52;
   color-scheme: dark;
 }
 
@@ -93,6 +101,10 @@ html[data-theme='cinnamon-roast'] {
   --color-shadow-rgb: 10 6 4;
   --color-bezel-rgb: 20 14 11;
   --color-desktop-bg-rgb: 22 16 13;
+  --color-banner-bg-rgb: 64 40 26;
+  --color-banner-ink-rgb: 250 241 230;
+  --color-banner-badge-rgb: 222 178 110;
+  --color-banner-crust-rgb: 148 92 52;
   color-scheme: dark;
 }
 

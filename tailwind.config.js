@@ -30,6 +30,10 @@ export default {
         gold: 'rgb(var(--color-gold-rgb) / <alpha-value>)',
         bezel: 'rgb(var(--color-bezel-rgb) / <alpha-value>)',
         'desktop-bg': 'rgb(var(--color-desktop-bg-rgb) / <alpha-value>)',
+        'banner-bg': 'rgb(var(--color-banner-bg-rgb) / <alpha-value>)',
+        'banner-ink': 'rgb(var(--color-banner-ink-rgb) / <alpha-value>)',
+        'banner-badge': 'rgb(var(--color-banner-badge-rgb) / <alpha-value>)',
+        'banner-crust': 'rgb(var(--color-banner-crust-rgb) / <alpha-value>)',
       },
       fontFamily: {
         sans: ['"Roboto Flex"', '"Roboto"', 'system-ui', '-apple-system', 'sans-serif'],
